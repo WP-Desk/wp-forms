@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.13] - 2026-12-22
+### Changed
+- Raised the minimum PHP version to 7.4
+
+### Fixed
+- Fixed the implicit nullable parameter deprecation in the default form field resolver on PHP 8.4 and later
+
 ## [2.4.12] - 2021-12-22
 ### Fixed
 - Fixed image input JS

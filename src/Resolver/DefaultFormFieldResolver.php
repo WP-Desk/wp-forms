@@ -19,7 +19,7 @@ class DefaultFormFieldResolver implements Resolver {
 		$this->dir_resolver = new DirResolver( __DIR__ . '/../../templates' );
 	}
 
-	public function resolve( $name, Renderer $renderer = null ) {
+	public function resolve( $name, ?Renderer $renderer = null ) {
 		return $this->dir_resolver->resolve( $name, $renderer );
 	}
 
